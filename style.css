@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation Bar */
+#navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: transparent;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+#navbar ul li {
+    margin-left: 20px;
+}
+
+#navbar ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+#navbar ul li a:hover {
+    background-color: orange;
+    border-radius: 5px;
+}
+
+/* Sections */
+section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    color: white;
+}
+
+#home {
+    background: #3498db;
+}
+
+#about {
+    background: #2ecc71;
+}
+
+#services {
+    background: #9b59b6;
+}
+
+#contact {
+    background: #e74c3c;
+}
+
+/* Navbar style after scrolling */
+.scrolled {
+    background-color: #222 !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #navbar {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    #navbar ul {
+        margin-top: 10px;
+    }
+
+    section {
+        font-size: 28px;
+        text-align: center;
+        padding: 20px;
+    }
+}
